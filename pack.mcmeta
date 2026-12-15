@@ -1,8 +1,8 @@
 {
 	"pack": {
-		"min_format": 97.1,
-		"max_format": 97.1,
-		"pack_format": 97.1,
+		"min_format": [97, 1],
+		"max_format": [97, 1],
+		"pack_format": 97,
         "description": "§3§lPNT Cubed\n§8➥ §7Resource Pack"
 	}
 }
