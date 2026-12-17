@@ -21,7 +21,7 @@ jobs:
           packsquash_version: latest
           options: |
             pack_directory = '.'
-          artifact_name: 'resourcepack'
+          artifact_name: 'resourcepack.zip'
           
       - name: Download artifact
         uses: actions/download-artifact@v4
