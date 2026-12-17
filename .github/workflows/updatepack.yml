@@ -21,12 +21,12 @@ jobs:
           packsquash_version: latest
           options: |
             pack_directory = '.'
-          artifact_name: 'resourcepack.zip'
+          artifact_name: 'resourcepack'
           
       - name: Download artifact
         uses: actions/download-artifact@v4
         with:
-          name: resourcepack
+          name: resourcepack.zip
 
       - name: Tag and create release
         uses: softprops/action-gh-release@v2
