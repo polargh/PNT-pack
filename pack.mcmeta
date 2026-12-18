@@ -1,7 +1,8 @@
 {
   "pack": {
-		"pack_format": 97,
-		"min_format": [97, 0],
-		"max_format": [97, 1],
-        "description": "§3§lPNT Cubed\n§8➥ §7Resource Pack"
-	}
+    "pack_format": 97,
+    "min_format": [97, 0],
+    "max_format": [97, 1],
+    "description": "§3§lPNT Cubed\n§8➥ §7Resource Pack"
+  }
+}
