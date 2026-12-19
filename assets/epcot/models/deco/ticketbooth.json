@@ -6,7 +6,7 @@
 		"1": "block/blue_terracotta",
 		"2": "block/quartz_block_bottom",
 		"3": "block/quartz_block_side",
-		"4": "block/quartz_pillar",
+		"4": "block/quartz_pillar_side",
 		"particle": "epcot:deco/ticketbooth"
 	},
 	"elements": [
@@ -131,9 +131,9 @@
 			}
 		},
 		{
-			"from": [-14, -3.01121, 12.25165],
-			"to": [30, 10.87332, 16.25165],
-			"rotation": {"angle": 0, "axis": "y", "origin": [8, -1.56894, 12.75165]},
+			"from": [-14.0875, -3.01121, 12.25165],
+			"to": [30.0875, 10.87332, 16.85165],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7.9625, -1.56894, 12.75165]},
 			"faces": {
 				"north": {"uv": [0, 9, 16, 16], "texture": "#2"},
 				"east": {"uv": [0, 0, 16, 16], "texture": "#2"},

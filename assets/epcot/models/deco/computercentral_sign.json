@@ -4,7 +4,8 @@
 	"textures": {
 		"0": "block/white_concrete",
 		"1": "epcot:deco/cc/computercentral_bkgd",
-		"2": "epcot:deco/cc/computercentral_text"
+		"2": "epcot:deco/cc/computercentral_text",
+		"particle": "epcot:deco/cc/computercentral_bkgd"
 	},
 	"elements": [
 		{

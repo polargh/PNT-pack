@@ -5,7 +5,7 @@
 		"0": "block/dropper_front",
 		"1": "block/cauldron_side",
 		"2": "block/bone_block_side",
-		"3": "block/quartz_pillar",
+		"3": "block/quartz_pillar_side",
 		"particle": "block/dropper_front"
 	},
 	"elements": [
